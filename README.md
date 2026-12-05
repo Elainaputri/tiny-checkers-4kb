@@ -1,5 +1,7 @@
-# Tiny checkers engine
+# tiny-checkers-4kb
 
-A deterministic Python engine for the Tiny Checkers gauntlet. `main.py` is self-contained and sends sequential POST requests to `MAKEFUN_ENV_URL`. It uses bounded iterative-deepening negamax with alpha-beta pruning and evaluates men, kings, advancement, and piece-square position.
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Elainaputri/tiny-checkers-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Elainaputri/tiny-checkers-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-Local validation requires the official kit and Docker. From the kit directory, run `node cli/makefun.mjs grade-local --kit . --bot /tmp/opencode/tiny-checkers-01/work --driver docker`.
+Bitboard English draughts engine in 4 KB of Python 3.13 for [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201).
